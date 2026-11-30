@@ -12829,12 +12829,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://jobs.ashbyhq.com/Deepgram/844ec2d9-4256-4be0-a6c6-78ebf1391a78"
   },
   {
-    "company": "delinea",
-    "role": "Technical Account Manager",
-    "status": "Evaluated",
-    "url": "https://jobs.ashbyhq.com/delinea/bbbce28b-8b04-481f-ab1a-16bad495e8ea"
-  },
-  {
     "company": "cartesia",
     "role": "IT Systems Engineer",
     "status": "Evaluated",
