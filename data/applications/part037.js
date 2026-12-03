@@ -90,12 +90,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Figma",
     "role": "Field Engineer",
-    "status": "Applied",
+    "status": "Closed",
     "appliedDate": "2026-11-28",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Application limit - not reviewed",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt on 2026-11-28 Eastern time.",
+    "notes": "Employer notified November 29, 2026 that the application would not be reviewed because an application limit was reached.",
     "jobUrl": ""
   },
   {
