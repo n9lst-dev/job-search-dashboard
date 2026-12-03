@@ -224,12 +224,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Prysmian",
     "role": "IT Support - Marion",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-03",
+    "stage": "Application-stage rejection",
     "source": "Company careers",
-    "notes": "Employer receipt confirms application submitted.",
+    "notes": "Application and subsequent rejection confirmed for requisition R-36951.",
     "jobUrl": ""
   },
   {
