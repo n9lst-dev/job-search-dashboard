@@ -185,5 +185,16 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation; user confirmed role",
     "notes": "Employer acknowledged submission November 26 and again November 28. User confirmed role. Counted once pending evidence of a distinct reapplication.",
     "jobUrl": ""
+  },
+  {
+    "company": "Driivz",
+    "role": "Technical Customer Success Manager",
+    "status": "Applied",
+    "appliedDate": "2026-11-23",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer receipt November 23 Eastern time (November 24 UTC). Exact role in confirmation subject.",
+    "jobUrl": ""
   }
 ]);
