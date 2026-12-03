@@ -23,7 +23,7 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "Everbridge",
-    "role": "(Technical) Customer Success Manager",
+    "role": "Technical Customer Success Manager - xMatters",
     "status": "Applied",
     "appliedDate": "2026-11-22",
     "rejectedDate": "",
