@@ -218,16 +218,5 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Application receipt and subsequent rejection confirmed.",
     "jobUrl": ""
-  },
-  {
-    "company": "Flow Engineering",
-    "role": "Solutions Architect - Remote",
-    "status": "Rejected",
-    "appliedDate": "",
-    "rejectedDate": "2026-11-09",
-    "stage": "Application-stage rejection",
-    "source": "Employer confirmation",
-    "notes": "Rejection confirms application; original submission date not verified.",
-    "jobUrl": ""
   }
 ]);
