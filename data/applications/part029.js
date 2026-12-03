@@ -663,12 +663,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Revenova LLC",
     "role": "Solution Sales Engineer",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-09",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-01",
+    "stage": "Application-stage rejection",
     "source": "Indeed",
-    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by Indeed; No rejection identified in matched evidence. ",
+    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by Indeed; No rejection identified in matched evidence.  Employer rejection received December 1, 2026.",
     "jobUrl": ""
   },
   {
@@ -773,12 +773,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Darktrace",
     "role": "Senior Solutions Engineer, Enterprise",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-19",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-01",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn",
-    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by LinkedIn; No rejection identified in matched evidence. ",
+    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by LinkedIn; No rejection identified in matched evidence.  Employer rejection received December 1, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4491465533/"
   },
   {
