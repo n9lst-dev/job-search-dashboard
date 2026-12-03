@@ -112,12 +112,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Bearing",
     "role": "Lead Solutions Engineer",
-    "status": "Applied",
+    "status": "Application Viewed",
     "appliedDate": "2026-12-02",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Application viewed December 3",
     "source": "LinkedIn confirmation",
-    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "notes": "LinkedIn confirmed submission and subsequent application view.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4491924932/"
   },
   {
@@ -206,6 +206,17 @@ window.APPLICATIONS.push(...[
     "stage": "Resume submitted directly - awaiting response",
     "source": "Direct email; user-confirmed opportunity",
     "notes": "Resume sent December 1, 2026 following LinkedIn contact November 29. User confirmed this was for a Frontier contractor job. Contracting employer and formal job title not established; not represented as direct employment with Frontier.",
+    "jobUrl": ""
+  },
+  {
+    "company": "LiveU",
+    "role": "Sales Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-03",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt of the application.",
     "jobUrl": ""
   }
 ]);
