@@ -112,12 +112,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Wynisco",
     "role": "Role not specified in confirmation",
-    "status": "Applied",
+    "status": "Closed",
     "appliedDate": "2026-11-21",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Location ineligible - India only",
     "source": "Employer confirmation",
-    "notes": "Employer acknowledgment confirms application receipt. Exact role unspecified where not named in the message; no requisition ID verified.",
+    "notes": "Employer acknowledgment confirms application receipt. Exact role unspecified where not named in the message; no requisition ID verified. User confirmed December 3 that updated careers page lists India-only opportunities; do not pursue. Historical confirmed November 21 application preserved; not an employer rejection.",
     "jobUrl": ""
   },
   {
