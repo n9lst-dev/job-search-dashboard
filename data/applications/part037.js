@@ -207,16 +207,5 @@ window.APPLICATIONS.push(...[
     "source": "Direct email; user-confirmed opportunity",
     "notes": "Resume sent December 1, 2026 following LinkedIn contact November 29. User confirmed this was for a Frontier contractor job. Contracting employer and formal job title not established; not represented as direct employment with Frontier.",
     "jobUrl": ""
-  },
-  {
-    "company": "Material Security",
-    "role": "Sr Technical Customer Success Manager",
-    "status": "Rejected",
-    "appliedDate": "2026-11-04",
-    "rejectedDate": "2026-11-05",
-    "stage": "Application-stage rejection",
-    "source": "Employer confirmation",
-    "notes": "Application receipt and subsequent rejection confirmed.",
-    "jobUrl": ""
   }
 ]);
