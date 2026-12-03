@@ -762,13 +762,14 @@ window.APPLICATIONS.push(...[
   {
     "company": "Sparksoft Corporation",
     "role": "Business Development Solution Architect",
-    "status": "Applied",
-    "appliedDate": "2026-11-19",
+    "status": "Incomplete",
+    "appliedDate": "",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Submission failed - completion not verified",
     "source": "LinkedIn",
-    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by LinkedIn; No rejection identified in matched evidence. ",
-    "jobUrl": "https://www.linkedin.com/jobs/view/4447058044/"
+    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by LinkedIn; No rejection identified in matched evidence.  LinkedIn subsequently reported a problem completing the application on November 20 for the same posting ID 4447058044 and requested resubmission. No completed resubmission found in Gmail. Do not count as confirmed submitted application.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4447058044/",
+    "attemptedDate": "2026-11-19"
   },
   {
     "company": "Darktrace",
