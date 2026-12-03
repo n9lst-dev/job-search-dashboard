@@ -112,12 +112,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Oracle",
     "role": "Oracle Cloud Infrastructure, Cloud Architect",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-24",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-03",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed submission for requisition 339105.",
+    "notes": "Application and subsequent rejection confirmed for requisition 339105.",
     "jobUrl": ""
   },
   {
