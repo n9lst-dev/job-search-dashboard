@@ -174,5 +174,16 @@ window.APPLICATIONS.push(...[
     "source": "LinkedIn confirmation",
     "notes": "LinkedIn confirmed submission December 2, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4487755992/"
+  },
+  {
+    "company": "Onapsis",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-11-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; user confirmed role",
+    "notes": "Employer acknowledged submission November 26 and again November 28. User confirmed role. Counted once pending evidence of a distinct reapplication.",
+    "jobUrl": ""
   }
 ]);
