@@ -97,5 +97,82 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed application receipt on 2026-11-28 Eastern time.",
     "jobUrl": ""
+  },
+  {
+    "company": "Everbridge",
+    "role": "Senior Solutions Consultant",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4486552641/"
+  },
+  {
+    "company": "Bearing",
+    "role": "Lead Solutions Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4491924932/"
+  },
+  {
+    "company": "HCLTech",
+    "role": "Presales Solutions Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4490133477/"
+  },
+  {
+    "company": "Edison Smart",
+    "role": "Senior Solutions Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4489931713/"
+  },
+  {
+    "company": "Stealth Startup",
+    "role": "Solutions Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4487128832/"
+  },
+  {
+    "company": "Rithum",
+    "role": "Senior Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4487838082/"
+  },
+  {
+    "company": "Investigo",
+    "role": "Solutions Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-02",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4487755992/"
   }
 ]);
