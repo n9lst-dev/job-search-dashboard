@@ -312,13 +312,14 @@ window.APPLICATIONS.push(...[
   {
     "company": "OpenRouter",
     "role": "Solutions Architect",
-    "status": "Applied",
+    "status": "Closed",
     "appliedDate": "2026-11-11",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Position filled November 25",
     "source": "Company careers",
-    "notes": "Employer confirmation received. Distinct from previously rejected Customer Engineer application.",
-    "jobUrl": ""
+    "notes": "Employer confirmation received. Distinct from previously rejected Customer Engineer application. Employer notice November 25 names Solutions Architect, Partnerships and confirms an offer was accepted. Matched to only November Solutions Architect application; not a candidate-specific rejection.",
+    "jobUrl": "",
+    "closedDate": "2026-11-25"
   },
   {
     "company": "Popl Co",
