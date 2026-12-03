@@ -12,14 +12,15 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "Insider One",
-    "role": "Solutions Engineer",
-    "status": "Applied / Waiting",
+    "role": "Solutions Consultant - United States",
+    "status": "Rejected",
     "appliedDate": "2026-09-09",
-    "rejectedDate": "",
-    "stage": "Application submitted",
-    "signal": "Very strong fit; enterprise SaaS Solutions Engineering role spanning discovery, solution design, personalized demos, technical RFP/RFI responses, APIs and integrations, product feedback, and Customer Success handoff.",
-    "notes": "MarTech and CDP platform experience is the primary learnable product-domain gap. Strong alignment across enterprise SaaS, customer-facing architecture, integrations, technical presentations, and pre-sales collaboration.",
-    "jobUrl": ""
+    "rejectedDate": "2026-11-20",
+    "stage": "Application-stage rejection",
+    "signal": "Employer proceeded with other candidates.",
+    "notes": "MarTech and CDP platform experience is the primary learnable product-domain gap. Strong alignment across enterprise SaaS, customer-facing architecture, integrations, technical presentations, and pre-sales collaboration. Employer confirmation September 9 explicitly names Solutions Consultant - United States; rejection November 20 matches exact title. Original generic Solutions Engineer label corrected.",
+    "jobUrl": "",
+    "source": "Employer confirmation and rejection"
   },
   {
     "company": "Unily",
