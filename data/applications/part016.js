@@ -24,14 +24,14 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "Archera",
-    "role": "Role not specified in confirmation",
+    "role": "Senior Technical Account Manager",
     "status": "Applied",
     "appliedDate": "2026-11-11",
     "rejectedDate": "",
     "stage": "Application submitted",
     "source": "Company careers",
-    "notes": "Employer acknowledged a new application; confirmation does not name the position.",
-    "jobUrl": ""
+    "notes": "Application receipt confirmed. Title matched to the posting in the same-day application discussion.",
+    "jobUrl": "https://job-boards.greenhouse.io/archera/jobs/5363823008"
   },
   {
     "company": "Pursuit",
@@ -300,7 +300,7 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "OpenRouter",
-    "role": "Solutions Architect",
+    "role": "Solutions Architect, Partnerships",
     "status": "Closed",
     "appliedDate": "2026-11-11",
     "rejectedDate": "",
