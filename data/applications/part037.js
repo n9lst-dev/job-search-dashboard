@@ -196,5 +196,16 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer receipt November 23 Eastern time (November 24 UTC). Exact role in confirmation subject.",
     "jobUrl": ""
+  },
+  {
+    "company": "Frontier (contractor opportunity)",
+    "role": "Contractor position (formal title unconfirmed)",
+    "status": "Applied",
+    "appliedDate": "2026-12-01",
+    "rejectedDate": "",
+    "stage": "Resume submitted directly - awaiting response",
+    "source": "Direct email; user-confirmed opportunity",
+    "notes": "Resume sent December 1, 2026 following LinkedIn contact November 29. User confirmed this was for a Frontier contractor job. Contracting employer and formal job title not established; not represented as direct employment with Frontier.",
+    "jobUrl": ""
   }
 ]);
