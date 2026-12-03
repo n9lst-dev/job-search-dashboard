@@ -23,12 +23,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "chainalysis-careers",
     "role": "Solutions Architect",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-10-30",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-11-19",
+    "stage": "Application-stage rejection (unique matching application)",
     "jobUrl": "https://jobs.ashbyhq.com/chainalysis-careers/c887c9fe-e9de-445a-9504-9d034465313e",
     "resumeStrategy": "V3.3 Master",
-    "notes": "Nov 19, 2026 Chainalysis rejection email does not identify the role. Potential match to this Oct 30 Solutions Architect application, but not confirmed. Outcome flagged for role-level verification; do not count as rejected until matched."
+    "notes": "Employer acknowledgment October 30 and rejection November 19, 2026. Rejection does not name the role; matched to the only Chainalysis application found in the repository and Gmail search since August 1."
   }
 ]);
