@@ -233,17 +233,6 @@ window.APPLICATIONS.push(...[
     "jobUrl": ""
   },
   {
-    "company": "Tanisha Systems",
-    "role": "Job #26-23199 (title unspecified)",
-    "status": "Applied",
-    "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
-    "source": "Direct / recruiter",
-    "notes": "Separate earlier resume acknowledgement for Job #26-23199; the job title is not stated. May overlap another Tanisha submission and needs reconciliation.",
-    "jobUrl": ""
-  },
-  {
     "company": "Brains Technology Solution",
     "role": "Core Architect/ Observability Architect or Senior Solutions Architect",
     "status": "Applied",
@@ -262,7 +251,7 @@ window.APPLICATIONS.push(...[
     "rejectedDate": "",
     "stage": "Application submitted",
     "source": "Dice",
-    "notes": "Dice confirmed application successfully submitted; uncertain if related to earlier Job #26-23199 receipt.",
+    "notes": "Dice and user-provided confirmation establish successful submission November 11. Same-day generic resume receipt for Job #26-23199 may relate to this application; retained in notes, not counted separately without proof of a distinct submission.",
     "jobUrl": ""
   },
   {
