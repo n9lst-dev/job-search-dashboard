@@ -23,24 +23,24 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "Oscilar",
-    "role": "TAM Director",
-    "status": "Applied",
+    "role": "TAM Director (US)",
+    "status": "Rejected",
     "appliedDate": "2026-11-22",
-    "rejectedDate": "",
-    "stage": "Application submitted (user HiringCafe tracker)",
-    "source": "User-provided HiringCafe tracker",
-    "notes": "User-provided HiringCafe export marks this posting Applied. Date reflects tracker Updated field, not independently verified submission date. ",
+    "rejectedDate": "2026-12-04",
+    "stage": "Application-stage rejection",
+    "source": "HiringCafe tracker; employer confirmation",
+    "notes": "Application date reflects the HiringCafe tracker’s Updated field and is not independently verified. Employer confirmed rejection December 4, 2026.",
     "jobUrl": "https://hiringcafe.com/job/lza3vcx1qqdcwwpe"
   },
   {
     "company": "Oscilar",
-    "role": "Technical Account Manager",
-    "status": "Applied",
+    "role": "Technical Account Manager (US)",
+    "status": "Rejected",
     "appliedDate": "2026-11-21",
-    "rejectedDate": "",
-    "stage": "Application submitted (user HiringCafe tracker)",
-    "source": "User-provided HiringCafe tracker",
-    "notes": "User-provided HiringCafe export marks this posting Applied. Date reflects tracker Updated field, not independently verified submission date. ",
+    "rejectedDate": "2026-12-04",
+    "stage": "Application-stage rejection",
+    "source": "HiringCafe tracker; employer confirmation",
+    "notes": "Application date reflects the HiringCafe tracker’s Updated field and is not independently verified. Employer confirmed rejection December 4, 2026.",
     "jobUrl": "https://hiringcafe.com/job/9aunxexj8cywmn1z"
   },
   {
@@ -90,12 +90,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Bitmovin",
     "role": "Product Solutions Engineer – Observability",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-24",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-04",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Bitmovin employer application confirmation received November 24, 2026. Exact position title provided by candidate: Product Solutions Engineer – Observability. No outcome reported; resume version not confirmed.",
+    "notes": "Employer acknowledged receipt November 24, 2026 and confirmed rejection December 4, 2026.",
     "jobUrl": ""
   },
   {
