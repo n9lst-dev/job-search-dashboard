@@ -8,6 +8,25 @@
     document.body.appendChild(s);
   });
 
+  // A later import for the same dated Ashby requisition must not replace or
+  // double-count the original record. Unknown dates and reapplications stay separate.
+  function keepOriginalApplications(applications) {
+    const seen = new Set();
+    return applications.filter(row => {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(row.appliedDate || '')) return true;
+      let url;
+      try { url = new URL(row.jobUrl); } catch { return true; }
+      if (url.protocol !== 'https:' || url.hostname !== 'jobs.ashbyhq.com'
+          || url.port || url.username || url.password) return true;
+      const match = /^\/[^/]+\/[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\/?$/i.exec(url.pathname);
+      if (!match) return true;
+      const key = match[0].toLowerCase().replace(/\/$/, '') + '|' + row.appliedDate;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
+
   async function boot() {
     try {
       window.APPLICATIONS = [];
@@ -32,6 +51,7 @@
           failedFiles.push(file);
         }
       }
+      window.APPLICATIONS = keepOriginalApplications(window.APPLICATIONS);
       for (const file of manifest.overrides || []) await load(file);
       if (manifest.weekly) await load(manifest.weekly);
       if (manifest.pipeline) await load(manifest.pipeline);
