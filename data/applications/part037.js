@@ -225,9 +225,9 @@ window.APPLICATIONS.push(...[
     "status": "Recruiter Screen",
     "appliedDate": "",
     "rejectedDate": "",
-    "stage": "Recruiter screen invited December 3",
+    "stage": "Recruiter screen scheduled for December 8, 2026",
     "source": "Employer confirmation",
-    "notes": "Recruiter confirmed receipt and invited an initial conversation. Original submission date was not verified.",
+    "notes": "Employer confirmed the recruiter screen. Original submission date was not verified.",
     "jobUrl": "https://jobs.ashbyhq.com/socket/201e9e2d-a35a-4293-af1c-9ff299c64083/"
   }
 ]);
