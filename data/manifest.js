@@ -45,7 +45,8 @@ window.JOB_DATA_MANIFEST = {
     "data/applications/part034.js",
     "data/applications/part035.js",
     "data/applications/part036.js",
-    "data/applications/part037.js"
+    "data/applications/part037.js",
+    "data/applications/part038.js"
   ],
   overrides: [
     "data/overrides/part001.js",

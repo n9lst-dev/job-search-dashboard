@@ -4190,12 +4190,6 @@ window.JOB_RADAR_PIPELINE = [
   },
   {
     "company": "socket",
-    "role": "Technical Account Manager, Enterprise",
-    "status": "Evaluated",
-    "url": "https://jobs.ashbyhq.com/socket/201e9e2d-a35a-4293-af1c-9ff299c64083"
-  },
-  {
-    "company": "socket",
     "role": "Technical Account Manager, Commercial",
     "status": "Evaluated",
     "url": "https://jobs.ashbyhq.com/socket/c22588ba-5e23-4f48-88fa-beeb15430261"
