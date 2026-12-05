@@ -101,12 +101,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Everbridge",
     "role": "Senior Solutions Consultant",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-02",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-05",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn confirmation",
-    "notes": "LinkedIn confirmed submission December 2, 2026.",
+    "notes": "LinkedIn confirmed submission December 2 and reported the rejection December 5, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4486552641/"
   },
   {
