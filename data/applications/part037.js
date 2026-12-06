@@ -24,13 +24,13 @@ window.APPLICATIONS.push(...[
   {
     "company": "Shift5",
     "role": "Solutions Engineer",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-02",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-06",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt on 2026-12-02 Eastern time.",
-    "jobUrl": ""
+    "notes": "Employer confirmed receipt December 2; LinkedIn reported the rejection December 6, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4494419255/"
   },
   {
     "company": "Venice",
@@ -240,5 +240,16 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation; applicant confirmed date",
     "notes": "Employer confirmed receipt and applicant confirmed submission date.",
     "jobUrl": ""
+  },
+  {
+    "company": "Mayflower",
+    "role": "Streaming Technology Expert",
+    "status": "Applied",
+    "appliedDate": "2026-12-06",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt of the application.",
+    "jobUrl": "https://mayflower.recruitee.com/o/streaming-technology-expert"
   }
 ]);
