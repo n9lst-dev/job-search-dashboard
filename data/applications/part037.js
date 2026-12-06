@@ -234,11 +234,11 @@ window.APPLICATIONS.push(...[
     "company": "ITSM Solutions LLC",
     "role": "Network & Smart Hands Technician – Indianapolis, IN",
     "status": "Applied",
-    "appliedDate": "",
+    "appliedDate": "2026-12-03",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed receipt in a notice dated December 3, 2026. Exact submission date not verified.",
+    "source": "Employer confirmation; applicant confirmed date",
+    "notes": "Employer confirmed receipt and applicant confirmed submission date.",
     "jobUrl": ""
   }
 ]);
