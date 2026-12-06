@@ -229,5 +229,16 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed the recruiter screen. Original submission date was not verified.",
     "jobUrl": "https://jobs.ashbyhq.com/socket/201e9e2d-a35a-4293-af1c-9ff299c64083/"
+  },
+  {
+    "company": "ITSM Solutions LLC",
+    "role": "Network & Smart Hands Technician – Indianapolis, IN",
+    "status": "Applied",
+    "appliedDate": "",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt in a notice dated December 3, 2026. Exact submission date not verified.",
+    "jobUrl": ""
   }
 ]);
