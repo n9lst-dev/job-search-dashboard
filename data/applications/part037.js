@@ -244,12 +244,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Mayflower",
     "role": "Streaming Technology Expert",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-06",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-07",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed receipt of the application.",
+    "notes": "Employer confirmed application receipt Dec 6 and declined to move forward Dec 7.",
     "jobUrl": "https://mayflower.recruitee.com/o/streaming-technology-expert"
   }
 ]);
