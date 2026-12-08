@@ -2809,12 +2809,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://careers-gdms.icims.com/jobs/75797/systems-engineer---fcswg/job"
   },
   {
-    "company": "careers-hyland",
-    "role": "Senior Implementation Engineer",
-    "status": "Possible",
-    "url": "https://careers-hyland.icims.com/jobs/14564/senior-implementation-engineer/job"
-  },
-  {
     "company": "careers-gdms",
     "role": "Systems Engineer – Regional Strike Programs(Hardware-Systems / Systems / Test & Integration / MBSE)",
     "status": "Awaiting review",
@@ -5207,12 +5201,6 @@ window.JOB_RADAR_PIPELINE = [
     "role": "NA A&PS Presales Solution Architect",
     "status": "Evaluated",
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/All-Virginia-United-States-of-America/NA-A-PS-Presales-Solution-Architect_1214871-2"
-  },
-  {
-    "company": "hpe",
-    "role": "Presales Solutions Architect (Channel) - IL",
-    "status": "Evaluated",
-    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/All-Illinois-United-States-of-America/Presales-Solutions-Architect--Channel----IL_1215440"
   },
   {
     "company": "globalfoundries",
@@ -8861,12 +8849,6 @@ window.JOB_RADAR_PIPELINE = [
     "role": "Solutions Architect, Enterprise",
     "status": "Evaluated",
     "url": "https://careers.nebius.com/?gh_jid=4979798101"
-  },
-  {
-    "company": "pingidentity",
-    "role": "Senior Technical Account Manager",
-    "status": "Evaluated",
-    "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8770571002"
   },
   {
     "company": "omadahealth",
