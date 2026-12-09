@@ -37,12 +37,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Everus Construction, Inc.",
     "role": "Systems Architect",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-09",
+    "stage": "Application-stage rejection",
     "source": "Indeed",
-    "notes": "Indeed and employer confirmation Nov 11 (Eastern). Advertised location Bismarck, North Dakota; location may conflict with remote preference.",
+    "notes": "Indeed and employer confirmation Nov 11 (Eastern). Advertised location Bismarck, North Dakota; location may conflict with remote preference. Employer confirmed on Dec 9 the application would not advance.",
     "jobUrl": ""
   },
   {
