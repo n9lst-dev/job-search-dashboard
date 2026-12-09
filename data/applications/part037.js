@@ -233,12 +233,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "ITSM Solutions LLC",
     "role": "Network & Smart Hands Technician – Indianapolis, IN",
-    "status": "Offer",
+    "status": "Applied / Waiting",
     "appliedDate": "2026-12-03",
     "rejectedDate": "",
-    "stage": "Contractor offer received Dec 7, 2026",
+    "stage": "Pending company response",
     "source": "Employer confirmation; applicant confirmed date",
-    "notes": "Employer confirmed receipt and applicant confirmed submission date. Employer sent a field technician contractor offer on Dec 7; acceptance not confirmed.",
+    "notes": "Application submitted Dec 3. Follow-up requesting clarification sent Dec 7; awaiting company response.",
     "jobUrl": ""
   },
   {
