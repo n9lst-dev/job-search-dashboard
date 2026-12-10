@@ -222,12 +222,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Socket",
     "role": "Technical Account Manager, Enterprise",
-    "status": "Recruiter Screen",
+    "status": "Interview",
     "appliedDate": "",
     "rejectedDate": "",
-    "stage": "Recruiter screen completed December 8, 2026; awaiting next steps",
+    "stage": "Hiring manager interview invited Dec. 10, 2026; scheduling pending",
     "source": "Employer confirmation",
-    "notes": "Recruiter screen took place December 8. Original submission date was not verified.",
+    "notes": "Recruiter screen completed Dec. 8. Hiring manager interview invited Dec. 10; no confirmed appointment. Original submission date unverified.",
     "jobUrl": "https://jobs.ashbyhq.com/socket/201e9e2d-a35a-4293-af1c-9ff299c64083/"
   },
   {
@@ -251,5 +251,49 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed application receipt Dec 6 and declined to move forward Dec 8.",
     "jobUrl": "https://mayflower.recruitee.com/o/streaming-technology-expert"
+  },
+  {
+    "company": "ScaleOps",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-10",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "LinkedIn confirmed application submission Dec. 10, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4488879059/"
+  },
+  {
+    "company": "ControlUp",
+    "role": "Technical Relationship Manager (USA)",
+    "status": "Applied",
+    "appliedDate": "2026-12-10",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed application submission Dec. 10, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4485073293/"
+  },
+  {
+    "company": "Derflan, Inc.",
+    "role": "Solutions Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-10",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "LinkedIn confirmed application submission Dec. 10, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4500454497/"
+  },
+  {
+    "company": "Braze",
+    "role": "Technical Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-10",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "LinkedIn confirmed application submission Dec. 10, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4498809588/"
   }
 ]);
