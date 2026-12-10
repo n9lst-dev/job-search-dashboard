@@ -222,12 +222,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "PagerDuty",
     "role": "Senior Solutions Consultant",
-    "status": "Applied / Waiting",
+    "status": "Rejected",
     "appliedDate": "2026-08-31",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-10",
+    "stage": "Application-stage rejection",
     "signal": "Strong fit; tailored application submitted.",
-    "notes": "Compensation listed publicly at $144K-$197.2K.",
+    "notes": "Compensation listed publicly at $144K-$197.2K. Employer confirmed Dec. 10 that this application would not advance.",
     "jobUrl": ""
   },
   {
