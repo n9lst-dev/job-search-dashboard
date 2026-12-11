@@ -46,12 +46,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Glow",
     "role": "Technical Account Manager",
-    "status": "Applied",
+    "status": "Closed",
     "appliedDate": "2026-11-22",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Position filled Dec. 10, 2026",
     "source": "Employer confirmation; HiringCafe tracker",
-    "notes": "Employer acknowledgment confirms application receipt. Exact role unspecified where not named in the message; no requisition ID verified. HiringCafe tracker export dated Nov 22, 2026 identifies exact posting and role; export Updated field is not independently verified as submission date.",
+    "notes": "Employer acknowledgment confirms application receipt. Exact role unspecified where not named in the message; no requisition ID verified. HiringCafe tracker export dated Nov 22, 2026 identifies exact posting and role; export Updated field is not independently verified as submission date. Employer confirmed the position was filled Dec. 10 and stopped processing applications.",
     "jobUrl": "https://hiringcafe.com/job/7pnla1qsr13wy37l"
   },
   {
