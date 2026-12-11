@@ -225,9 +225,9 @@ window.APPLICATIONS.push(...[
     "status": "Interview",
     "appliedDate": "",
     "rejectedDate": "",
-    "stage": "Hiring manager interview invited Dec. 10, 2026; scheduling pending",
+    "stage": "CTO interview scheduled Dec. 16, 2026, 4:00–4:30 p.m. Eastern",
     "source": "Employer confirmation",
-    "notes": "Recruiter screen completed Dec. 8. Hiring manager interview invited Dec. 10; no confirmed appointment. Original submission date unverified.",
+    "notes": "Recruiter screen completed Dec. 8. CTO interview confirmed Dec. 11. Original submission date unverified.",
     "jobUrl": "https://jobs.ashbyhq.com/socket/201e9e2d-a35a-4293-af1c-9ff299c64083/"
   },
   {
@@ -288,12 +288,23 @@ window.APPLICATIONS.push(...[
   {
     "company": "Braze",
     "role": "Technical Architect",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-10",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-11",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn and employer confirmation",
-    "notes": "LinkedIn confirmed application submission Dec. 10, 2026.",
+    "notes": "Applied Dec. 10; employer declined Dec. 11, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4498809588/"
+  },
+  {
+    "company": "Mitiga",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "",
+    "rejectedDate": "",
+    "stage": "Application receipt confirmed",
+    "source": "Employer confirmation",
+    "notes": "Employer acknowledged receipt Dec. 11, 2026; original submission date unverified.",
+    "jobUrl": ""
   }
 ]);
