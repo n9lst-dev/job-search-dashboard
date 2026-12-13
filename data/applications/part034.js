@@ -2,12 +2,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Legrand",
     "role": "Technical Account Manager",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-22",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-13",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation; HiringCafe tracker",
-    "notes": "Employer acknowledgment confirms application receipt. Exact role unspecified where not named in the message; no requisition ID verified. HiringCafe tracker export dated Nov 22, 2026 identifies exact posting and role; export Updated field is not independently verified as submission date.",
+    "notes": "Employer acknowledgment confirms application receipt. Exact role unspecified where not named in the message; no requisition ID verified. HiringCafe tracker export dated Nov 22, 2026 identifies exact posting and role; export Updated field is not independently verified as submission date. Employer confirmed it proceeded with other applicants.",
     "jobUrl": "https://hiringcafe.com/job/ovdn8qyxa4iajn3q"
   },
   {
