@@ -69,12 +69,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Noma Security",
     "role": "Solutions Architect",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-13",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn",
-    "notes": "LinkedIn and employer confirmations received.",
+    "notes": "LinkedIn and employer confirmations received. LinkedIn confirmed the application outcome for this role.",
     "jobUrl": ""
   },
   {
