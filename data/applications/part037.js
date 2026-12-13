@@ -46,12 +46,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Noma Security",
     "role": "Senior Customer Engineer",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-02",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-12",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt on 2026-12-02 Eastern time.",
+    "notes": "Employer confirmed application receipt on 2026-12-02 Eastern time. LinkedIn confirmed the application outcome for this role.",
     "jobUrl": ""
   },
   {
@@ -211,12 +211,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "LiveU",
     "role": "Sales Engineer",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-03",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-13",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed receipt of the application.",
+    "notes": "Employer confirmed receipt of the application. Employer confirmed it proceeded with other candidates.",
     "jobUrl": ""
   },
   {
