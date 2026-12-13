@@ -3535,12 +3535,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://jobs.lever.co/mendix/ad9b9940-188b-409c-80b1-0fbc73cdca40"
   },
   {
-    "company": "socure",
-    "role": "Senior Technical Program Manager, Partner Ecosystem",
-    "status": "Evaluated",
-    "url": "https://jobs.ashbyhq.com/socure/098f230b-072f-45f9-a723-1ac93ba30780"
-  },
-  {
     "company": "salient",
     "role": "Technical Program Manager, Taylor",
     "status": "Evaluated",
@@ -3641,12 +3635,6 @@ window.JOB_RADAR_PIPELINE = [
     "role": "Senior Solutions Engineer",
     "status": "Evaluated",
     "url": "https://jobs.ashbyhq.com/synthesia/77cf4090-2f3a-4452-b4d9-a609e742964f"
-  },
-  {
-    "company": "synthesia",
-    "role": "Senior Solutions Engineer",
-    "status": "Awaiting review",
-    "url": "https://jobs.ashbyhq.com/synthesia/689f6008-d096-4a2e-90a6-82ca1eaf6d90"
   },
   {
     "company": "realitydefender",
@@ -6163,12 +6151,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4457701009"
   },
   {
-    "company": "gitlab",
-    "role": "Staff Solutions Architect, AI Subject Matter Expert",
-    "status": "Evaluated",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8886426002"
-  },
-  {
     "company": "instacart",
     "role": "Senior Software Engineer II, Ads Data Solutions Engineering",
     "status": "Evaluated",
@@ -6805,12 +6787,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://job-boards.greenhouse.io/liberate/jobs/5461127008"
   },
   {
-    "company": "liberate",
-    "role": "Solutions Engineering Manager",
-    "status": "Evaluated",
-    "url": "https://job-boards.greenhouse.io/liberate/jobs/5461115008"
-  },
-  {
     "company": "lilasciences",
     "role": "Staff IT Systems Engineer, Endpoints",
     "status": "Evaluated",
@@ -7139,12 +7115,6 @@ window.JOB_RADAR_PIPELINE = [
     "role": "Manager, Solutions Engineering",
     "status": "Evaluated",
     "url": "https://jobs.ashbyhq.com/omni/b778fb2c-ec58-44c4-a277-f4587e3c5014"
-  },
-  {
-    "company": "n8n",
-    "role": "Technical Account Manager (US)",
-    "status": "Evaluated",
-    "url": "https://jobs.ashbyhq.com/n8n/d7efe3a6-bea9-4b3b-b8ee-3e91bfd5cef7"
   },
   {
     "company": "nexxen",
@@ -10651,12 +10621,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://www.wiz.io/careers/job/4703947006/:title?gh_jid=4703947006"
   },
   {
-    "company": "wayvia",
-    "role": "Solutions Engineer II",
-    "status": "Evaluated",
-    "url": "https://job-boards.greenhouse.io/wayvia/jobs/8822291002"
-  },
-  {
     "company": "waymo",
     "role": "Technical Program Manager - Onboard Systems, ML Modeling",
     "status": "Evaluated",
@@ -12061,12 +12025,6 @@ window.JOB_RADAR_PIPELINE = [
     "url": "https://boards.greenhouse.io/neo4j/jobs/4727928006?gh_jid=4727928006"
   },
   {
-    "company": "newrelic",
-    "role": "Senior Technical Success Manager",
-    "status": "Possible",
-    "url": "https://job-boards.greenhouse.io/newrelic/jobs/5441727008"
-  },
-  {
     "company": "myriad360",
     "role": "Senior Network Solutions Architect (Remote)",
     "status": "Evaluated",
@@ -12113,12 +12071,6 @@ window.JOB_RADAR_PIPELINE = [
     "role": "Enterprise Technical Account Manager",
     "status": "Evaluated",
     "url": "https://jobs.ashbyhq.com/teleskope/8a9c07ca-94ee-47c2-ae3d-b5f9f8cd1788"
-  },
-  {
-    "company": "tonicai",
-    "role": "Solution Architect, Agent & Software Testing",
-    "status": "Evaluated",
-    "url": "https://jobs.ashbyhq.com/TonicAI/c9c2be4b-d7b8-42c0-9f67-1c4579fcfc09"
   },
   {
     "company": "snowflake",

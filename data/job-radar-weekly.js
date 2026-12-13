@@ -1,1 +1,1 @@
-window.JOB_RADAR_WEEKLY = {"weekStart":"2026-12-06","weekEnd":"2026-12-12","pipeline":{},"submissions":{"confirmed":0},"outcomes":{},"responses":{"recruiterResponses":0},"stages":{},"followUps":{},"resumeStrategies":{}};
+window.JOB_RADAR_WEEKLY = {"weekStart":"2026-12-13","weekEnd":"2026-12-19","pipeline":{},"submissions":{"confirmed":0},"outcomes":{},"responses":{"recruiterResponses":0},"stages":{},"followUps":{},"resumeStrategies":{}};
