@@ -785,12 +785,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Scale Computing",
     "role": "Technical Account Manager",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-19",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-14",
+    "stage": "Position filled; not selected",
     "source": "Employer",
-    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by Employer; No rejection identified in matched evidence. ",
+    "notes": "Employer confirmed the position was filled and the application would not proceed.",
     "jobUrl": ""
   }
 ]);
