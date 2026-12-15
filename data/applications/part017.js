@@ -59,12 +59,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Flip",
     "role": "Solution Engineer - US",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-15",
+    "stage": "Application-stage rejection",
     "source": "Indeed",
-    "notes": "Indeed submission and Flip employer confirmation Nov 11 Eastern; location listed New York.",
+    "notes": "Indeed submission and Flip employer confirmation Nov 11 Eastern; location listed New York. Employer declined to move forward.",
     "jobUrl": ""
   },
   {
