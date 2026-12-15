@@ -306,5 +306,49 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer acknowledged receipt Dec. 11, 2026; original submission date unverified.",
     "jobUrl": ""
+  },
+  {
+    "company": "Coursedog",
+    "role": "Sales Solutions Engineer - Ed Tech",
+    "status": "Applied",
+    "appliedDate": "2026-12-15",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4485624766/"
+  },
+  {
+    "company": "Talkdesk",
+    "role": "Senior Solution Consultant",
+    "status": "Applied",
+    "appliedDate": "2026-12-15",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4491588370/"
+  },
+  {
+    "company": "Nielsen",
+    "role": "Product Solutions Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-15",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4491667025/"
+  },
+  {
+    "company": "Aria Systems",
+    "role": "Senior Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-15",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4422425327/"
   }
 ]);
