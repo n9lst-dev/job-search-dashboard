@@ -350,5 +350,27 @@ window.APPLICATIONS.push(...[
     "source": "LinkedIn and employer confirmation",
     "notes": "Application submission confirmed Dec. 15, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4422425327/"
+  },
+  {
+    "company": "Sapiens",
+    "role": "Lead Solution Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-15",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn confirmation",
+    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4500702113/"
+  },
+  {
+    "company": "PTC",
+    "role": "Principal Solutions Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-15",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4493908789/"
   }
 ]);
