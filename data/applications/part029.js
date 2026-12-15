@@ -563,12 +563,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "NewRocket",
     "role": "Senior Pre-Sales Solutions Consultant, Anthropic Professional Services",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-09",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-14",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn + employer",
-    "notes": "Backfilled from three-month email audit Nov 19, 2026. Submission confirmed by LinkedIn + employer; No rejection identified in matched evidence. ",
+    "notes": "Employer declined to move forward.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4462074198/"
   },
   {
