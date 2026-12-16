@@ -372,5 +372,104 @@ window.APPLICATIONS.push(...[
     "source": "LinkedIn and employer confirmation",
     "notes": "Application submission confirmed Dec. 15, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4493908789/"
+  },
+  {
+    "company": "Onyx Security",
+    "role": "Senior Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Blue Mantis",
+    "role": "Senior Technical Account Manager - Remote US Only",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Rippling",
+    "role": "Manager, Technical Account Management, Key Accounts",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Infiterra",
+    "role": "Solutions & Success Consultant (US)",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Seismic",
+    "role": "Sr. Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Bridgeway Benefit Technologies",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Conexiom",
+    "role": "Role not specified in confirmation",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026; the confirmation does not name the role.",
+    "jobUrl": ""
+  },
+  {
+    "company": "NiCE",
+    "role": "Senior Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Claroty",
+    "role": "Technical Account Manager, Healthcare",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
+    "jobUrl": ""
   }
 ]);
