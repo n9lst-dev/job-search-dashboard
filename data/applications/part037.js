@@ -471,5 +471,27 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed application receipt Dec. 16, 2026.",
     "jobUrl": ""
+  },
+  {
+    "company": "Ping Identity",
+    "role": "Role not specified in confirmation",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer and applicant confirmation",
+    "notes": "Separate Dec. 16 application confirmed; November application preserved. Employer confirmation does not name the role.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Vultr",
+    "role": "Strategic Customer Success Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-16",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer and applicant confirmation",
+    "notes": "Separate Dec. 16 application confirmed; November application preserved.",
+    "jobUrl": ""
   }
 ]);
