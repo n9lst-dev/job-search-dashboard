@@ -380,9 +380,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/e0umrxxktk6u38fv"
   },
   {
     "company": "Blue Mantis",
@@ -391,9 +391,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/bcuesnwwhb8miq7m"
   },
   {
     "company": "Rippling",
@@ -402,9 +402,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/sp8r04pmp252ymek"
   },
   {
     "company": "Infiterra",
@@ -413,9 +413,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/fq5muhqfl2r7o9vp"
   },
   {
     "company": "Seismic",
@@ -424,9 +424,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/veq1sa5459cwn638"
   },
   {
     "company": "Bridgeway Benefit Technologies",
@@ -435,20 +435,20 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/ggqpoi3jkt19ab6a"
   },
   {
     "company": "Conexiom",
-    "role": "Role not specified in confirmation",
+    "role": "Technical Account Manager",
     "status": "Applied",
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026; the confirmation does not name the role.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/oh0dtayhveqb3mdy"
   },
   {
     "company": "NiCE",
@@ -457,9 +457,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/amldofthibca2toj"
   },
   {
     "company": "Claroty",
@@ -468,9 +468,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026.",
-    "jobUrl": ""
+    "source": "Employer confirmation; HiringCafe export",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "jobUrl": "https://hiringcafe.com/job/nmzccq06r03opxvw"
   },
   {
     "company": "Ping Identity",
