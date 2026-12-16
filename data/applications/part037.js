@@ -200,12 +200,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Frontier (contractor opportunity)",
     "role": "Contractor position (formal title unconfirmed)",
-    "status": "Applied",
+    "status": "Offer",
     "appliedDate": "2026-12-01",
     "rejectedDate": "",
-    "stage": "Resume submitted directly - awaiting response",
-    "source": "Direct email; user-confirmed opportunity",
-    "notes": "Resume sent December 1, 2026 following LinkedIn contact November 29. User confirmed this was for a Frontier contractor job. Contracting employer and formal job title not established; not represented as direct employment with Frontier.",
+    "stage": "Contingent Infinite Computer Solutions offer received Dec. 16, 2026",
+    "source": "Direct email; applicant confirmation; written offer",
+    "notes": "Resume submitted Dec. 1 for a user-confirmed Frontier contractor opportunity. Infinite Computer Solutions issued a contingent offer Dec. 16 listing Senior .NET Technical Lead. Client assignment and acceptance are not confirmed.",
     "jobUrl": ""
   },
   {
@@ -225,9 +225,9 @@ window.APPLICATIONS.push(...[
     "status": "Interview",
     "appliedDate": "",
     "rejectedDate": "",
-    "stage": "CTO interview scheduled Dec. 16, 2026, 4:00–4:30 p.m. Eastern",
-    "source": "Employer confirmation",
-    "notes": "Recruiter screen completed Dec. 8. CTO interview confirmed Dec. 11. Original submission date unverified.",
+    "stage": "CTO interview completed Dec. 16, 2026; follow-up pending",
+    "source": "Employer and applicant confirmation",
+    "notes": "Recruiter screen completed Dec. 8. CTO interview completed Dec. 16. No next interview confirmed; original submission date unverified.",
     "jobUrl": "https://jobs.ashbyhq.com/socket/201e9e2d-a35a-4293-af1c-9ff299c64083/"
   },
   {
