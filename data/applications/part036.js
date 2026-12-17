@@ -156,12 +156,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Elastic",
     "role": "Sr. Solutions Architect - Mid Market West (Presales)",
-    "status": "Applied",
+    "status": "Closed",
     "appliedDate": "2026-11-27",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-17",
+    "stage": "Position no longer available",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed application received November 27.",
+    "notes": "Employer confirmed receipt November 27 and reported December 17 that the role was no longer available.",
     "jobUrl": ""
   },
   {
