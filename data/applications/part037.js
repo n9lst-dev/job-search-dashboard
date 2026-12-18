@@ -199,13 +199,13 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "Frontier (contractor opportunity)",
-    "role": "Contractor position (formal title unconfirmed)",
+    "role": "Solutions Architect",
     "status": "Offer",
     "appliedDate": "2026-12-01",
     "rejectedDate": "",
-    "stage": "Contingent Infinite Computer Solutions offer received Dec. 16, 2026",
+    "stage": "Contingent offer received Dec. 16; revised title Dec. 18, 2026",
     "source": "Direct email; applicant confirmation; written offer",
-    "notes": "Resume submitted Dec. 1 for a user-confirmed Frontier contractor opportunity. Infinite Computer Solutions issued a contingent offer Dec. 16 listing Senior .NET Technical Lead. Client assignment and acceptance are not confirmed.",
+    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised written offer lists Solutions Architect. Acceptance has not been confirmed.",
     "jobUrl": ""
   },
   {
@@ -492,6 +492,61 @@ window.APPLICATIONS.push(...[
     "stage": "Application submitted",
     "source": "Employer and applicant confirmation",
     "notes": "Separate Dec. 16 application confirmed; November application preserved.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Backblaze",
+    "role": "Sr. Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-18",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 18, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "GoFundMe",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-18",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 18, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Akamai Technologies",
+    "role": "Senior Solutions Architect (Req. 4546)",
+    "status": "Applied",
+    "appliedDate": "2026-12-18",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 18, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Akamai Technologies",
+    "role": "Solutions Architect II (Req. 4846)",
+    "status": "Applied",
+    "appliedDate": "2026-12-18",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 18, 2026.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Strivacity",
+    "role": "Role not specified in confirmation",
+    "status": "Applied",
+    "appliedDate": "2026-12-18",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 18, 2026; the confirmation does not name the role.",
     "jobUrl": ""
   }
 ]);
