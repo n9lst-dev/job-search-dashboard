@@ -548,5 +548,16 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed receipt on Dec. 18, 2026; the confirmation does not name the role.",
     "jobUrl": ""
+  },
+  {
+    "company": "Quantum Health",
+    "role": "Vendor Integration Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-18",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer and applicant confirmation",
+    "notes": "Employer confirmed application receipt on Dec. 18, 2026.",
+    "jobUrl": "https://jobs.lever.co/quantum-health/37b640a3-6553-467c-a21d-03aa4d915063"
   }
 ]);
