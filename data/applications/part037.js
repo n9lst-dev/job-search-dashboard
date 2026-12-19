@@ -203,9 +203,9 @@ window.APPLICATIONS.push(...[
     "status": "Offer",
     "appliedDate": "2026-12-01",
     "rejectedDate": "",
-    "stage": "Contingent offer received Dec. 16; revised title Dec. 18, 2026",
+    "stage": "Contingent offer accepted Dec. 18, 2026",
     "source": "Direct email; applicant confirmation; written offer",
-    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised written offer lists Solutions Architect. Acceptance has not been confirmed.",
+    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Onboarding completion and start not confirmed.",
     "jobUrl": ""
   },
   {
