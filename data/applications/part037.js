@@ -205,7 +205,7 @@ window.APPLICATIONS.push(...[
     "rejectedDate": "",
     "stage": "Contingent offer accepted Dec. 18, 2026",
     "source": "Direct email; applicant confirmation; written offer",
-    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Pre-hire paperwork submitted Dec. 20; employer review and start pending.",
+    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Pre-hire paperwork submitted Dec. 20 and acknowledged complete Dec. 21; screening clearance and start pending.",
     "jobUrl": ""
   },
   {
