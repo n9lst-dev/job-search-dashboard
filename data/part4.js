@@ -387,10 +387,10 @@ window.APPLICATIONS.push(...[
   {
     "company": "Bluehost",
     "role": "Technical Sales Engineer",
-    "status": "Applied / Waiting",
+    "status": "Rejected",
     "appliedDate": "2026-08-31",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-21",
+    "stage": "Application-stage rejection",
     "signal": "Excellent fit; technical sales role focused on discovery, demos, technical evaluations, cloud and hosting infrastructure, APIs, integrations, solution design, POCs, and sales enablement.",
     "notes": "Public posting lists $80K-$100K annual compensation plus bonus.",
     "jobUrl": ""
