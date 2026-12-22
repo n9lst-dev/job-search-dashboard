@@ -26,12 +26,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Black Duck Software, Inc.",
     "role": "Sr Technical Success Manager",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-22",
+    "stage": "Application-stage rejection",
     "source": "Company careers",
-    "notes": "Employer acknowledgement Nov 11 confirms this role was applied for.",
+    "notes": "Employer acknowledged the application Nov. 11 and confirmed it would not advance Dec. 22.",
     "jobUrl": ""
   },
   {
