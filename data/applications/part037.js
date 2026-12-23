@@ -2,12 +2,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Limble",
     "role": "Solutions Engineer",
-    "status": "Applied",
+    "status": "Closed",
     "appliedDate": "2026-12-02",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-23",
+    "stage": "Position filled before application review",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt on 2026-12-02 Eastern time.",
+    "notes": "Employer confirmed receipt Dec. 2 and reported Dec. 23 that the opening was filled before the application could be reviewed.",
     "jobUrl": ""
   },
   {
