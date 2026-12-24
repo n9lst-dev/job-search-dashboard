@@ -205,7 +205,7 @@ window.APPLICATIONS.push(...[
     "rejectedDate": "",
     "stage": "Contingent offer accepted Dec. 18, 2026",
     "source": "Direct email; applicant confirmation; written offer",
-    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Pre-hire paperwork submitted Dec. 20 and acknowledged complete Dec. 21; screening clearance and start pending.",
+    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Pre-hire paperwork acknowledged complete Dec. 21. Client onboarding underway Dec. 24; final clearance and start date pending.",
     "jobUrl": ""
   },
   {
@@ -332,12 +332,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Nielsen",
     "role": "Product Solutions Architect",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-15",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-23",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn and employer confirmation",
-    "notes": "Application submission confirmed Dec. 15, 2026.",
+    "notes": "Application submission confirmed Dec. 15; employer declined Dec. 23, 2026.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4491667025/"
   },
   {
