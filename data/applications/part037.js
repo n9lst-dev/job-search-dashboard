@@ -625,5 +625,49 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation; HiringCafe tracker",
     "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
     "jobUrl": "https://hiringcafe.com/job/g5j1pdmeozj54pgr"
+  },
+  {
+    "company": "Crescendo",
+    "role": "Solutions Engineer (US)",
+    "status": "Rejected",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "2026-12-27",
+    "stage": "Application-stage rejection",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt Dec. 26 and declined the application Dec. 27.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Zuora",
+    "role": "Solutions Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt Dec. 26. Separate from the September Customer Solution Engineer application.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Zafran Security",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-27",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt Dec. 27.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Instrumentl",
+    "role": "Founding Solutions Consultant",
+    "status": "Applied",
+    "appliedDate": "2026-12-27",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt Dec. 27.",
+    "jobUrl": "https://jobs.lever.co/Instrumentl/71e46ca5-c888-461b-bd71-31288465b788"
   }
 ]);
