@@ -559,5 +559,71 @@ window.APPLICATIONS.push(...[
     "source": "Employer and applicant confirmation",
     "notes": "Employer confirmed application receipt on Dec. 18, 2026.",
     "jobUrl": "https://jobs.lever.co/quantum-health/37b640a3-6553-467c-a21d-03aa4d915063"
+  },
+  {
+    "company": "CloudBees",
+    "role": "Technical Customer Success Manager - East Coast",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
+    "jobUrl": "https://hiringcafe.com/job/4k66voavyd603jdv"
+  },
+  {
+    "company": "Nearmap",
+    "role": "Strategic Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
+    "jobUrl": "https://hiringcafe.com/job/9lt04kdcq8cmz5y6"
+  },
+  {
+    "company": "Veriff",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "New submission confirmed Dec. 26 Eastern. Distinct HiringCafe listing from the November application; original rejection preserved.",
+    "jobUrl": "https://hiringcafe.com/job/ic5bn92qx3cratn0"
+  },
+  {
+    "company": "Zscaler",
+    "role": "Senior Technical Success Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
+    "jobUrl": "https://hiringcafe.com/job/rww1fqyk783nifdy"
+  },
+  {
+    "company": "Proof",
+    "role": "Enterprise Customer Success Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
+    "jobUrl": "https://hiringcafe.com/job/eu7k1jv2gmym9onj"
+  },
+  {
+    "company": "Novee Security",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
+    "jobUrl": "https://hiringcafe.com/job/g5j1pdmeozj54pgr"
   }
 ]);
