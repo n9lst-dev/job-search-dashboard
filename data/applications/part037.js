@@ -552,12 +552,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Quantum Health",
     "role": "Vendor Integration Engineer",
-    "status": "Applied",
+    "status": "Interview",
     "appliedDate": "2026-12-18",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Recruiter interview scheduled Dec. 31, 2026",
     "source": "Employer and applicant confirmation",
-    "notes": "Employer confirmed application receipt on Dec. 18, 2026.",
+    "notes": "Employer confirmed application receipt Dec. 18 and recruiter interview scheduling Dec. 28.",
     "jobUrl": "https://jobs.lever.co/quantum-health/37b640a3-6553-467c-a21d-03aa4d915063"
   },
   {
@@ -669,5 +669,38 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed receipt Dec. 27.",
     "jobUrl": "https://jobs.lever.co/Instrumentl/71e46ca5-c888-461b-bd71-31288465b788"
+  },
+  {
+    "company": "Elevate Digital",
+    "role": "Pre-Sales Solution Architect - Remote - Perm",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn",
+    "notes": "Application submission confirmed Dec. 26 Eastern.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4502966077/"
+  },
+  {
+    "company": "Cititec",
+    "role": "Solutions Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn",
+    "notes": "Application submission confirmed Dec. 26 Eastern.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4495487256/"
+  },
+  {
+    "company": "PartnerHero",
+    "role": "Solutions Engineer (US)",
+    "status": "Applied",
+    "appliedDate": "2026-12-26",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "LinkedIn",
+    "notes": "Application submission confirmed Dec. 26 Eastern.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4503323155/"
   }
 ]);
