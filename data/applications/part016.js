@@ -380,13 +380,13 @@ window.APPLICATIONS.push(...[
   {
     "company": "Saviynt",
     "role": "Senior Sales Engineer",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-11",
-    "rejectedDate": "",
-    "stage": "Application submitted",
-    "source": "LinkedIn",
-    "notes": "LinkedIn confirmed application sent November 11, 2026. Listed location: Boston, KY (Remote).",
-    "jobUrl": ""
+    "rejectedDate": "2026-12-26",
+    "stage": "Application-stage rejection",
+    "source": "LinkedIn and employer confirmation",
+    "notes": "Same requisition was labeled Senior Sales Engineer at submission and Sr. Solutions Engineer in the outcome. LinkedIn reported non-selection Dec. 26 Eastern; employer corroborated Dec. 28.",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4459359726/"
   },
   {
     "company": "1Kosmos",
