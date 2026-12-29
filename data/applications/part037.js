@@ -79,12 +79,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Payscale",
     "role": "Technical Account Manager",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-11-28",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-29",
+    "stage": "Application declined",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed application receipt on 2026-11-28 Eastern time.",
+    "notes": "Employer confirmed receipt Nov. 28 and declined the application Dec. 29, 2026.",
     "jobUrl": ""
   },
   {
