@@ -702,5 +702,38 @@ window.APPLICATIONS.push(...[
     "source": "LinkedIn",
     "notes": "Application submission confirmed Dec. 26 Eastern.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4503323155/"
+  },
+  {
+    "company": "Illumio",
+    "role": "Technical Account Manager II",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern. Separate title from the November Sr. Technical Account Manager application; historical rejection preserved.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Digi International",
+    "role": "Sr Technical Account Manager - (Remote US - East preferred)",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Teleport",
+    "role": "Senior Field Engineer",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern.",
+    "jobUrl": ""
   }
 ]);
