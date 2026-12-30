@@ -403,7 +403,7 @@ window.APPLICATIONS.push(...[
     "rejectedDate": "",
     "stage": "Application submitted",
     "source": "Employer confirmation; HiringCafe export",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting. Additional receipt for the same title on Dec. 30; export still lists the Dec. 16 posting. Separate application identity not established.",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting. A new submission was confirmed by the applicant on Dec. 30; it may be to the same requisition.",
     "jobUrl": "https://hiringcafe.com/job/sp8r04pmp252ymek"
   },
   {
@@ -727,14 +727,14 @@ window.APPLICATIONS.push(...[
   },
   {
     "company": "Teleport",
-    "role": "Senior Field Engineer",
+    "role": "Senior Technical Account Manager",
     "status": "Applied",
     "appliedDate": "2026-12-30",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
-    "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern.",
-    "jobUrl": ""
+    "source": "Applicant confirmation; HiringCafe tracker; employer acknowledgment",
+    "notes": "Applicant confirmed Senior TAM on Dec. 30, supported by HiringCafe export. Employer acknowledgment used the title Senior Field Engineer; no separate application confirmed.",
+    "jobUrl": "https://hiringcafe.com/job/tam6fpkvw0a4wc78"
   },
   {
     "company": "Hopper",
@@ -779,5 +779,27 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation; HiringCafe tracker",
     "notes": "Fresh Dec. 30 receipt and Applied export entry support a new dated attempt. Earlier Nov. 19 rejection retained; exact requisition relationship not established.",
     "jobUrl": "https://hiringcafe.com/job/4n5ts3q8f5p5ei4z"
+  },
+  {
+    "company": "Rippling",
+    "role": "Manager, Technical Account Management, Key Accounts",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer and applicant confirmation",
+    "notes": "Applicant confirmed a new submission Dec. 30; employer acknowledgment received that day. May be a repeat application to the Dec. 16 requisition; original application preserved.",
+    "jobUrl": ""
+  },
+  {
+    "company": "Synack",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer and applicant confirmation",
+    "notes": "Employer confirmed receipt Dec. 30; applicant confirmed the title.",
+    "jobUrl": ""
   }
 ]);
