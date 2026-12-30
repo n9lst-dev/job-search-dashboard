@@ -801,5 +801,16 @@ window.APPLICATIONS.push(...[
     "source": "Employer and applicant confirmation",
     "notes": "Employer confirmed receipt Dec. 30; applicant confirmed the title.",
     "jobUrl": ""
+  },
+  {
+    "company": "Opensity Solutions",
+    "role": "IT Solutions Architect",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Applicant and employer confirmation",
+    "notes": "Applicant confirmed submission Dec. 30, 2026 Eastern; employer acknowledgment received that day. Requisition R-02864, distinct from the October director applications.",
+    "jobUrl": "https://opensity.wd503.myworkdayjobs.com/en-US/Opensity/job/USA-Remote/IT-Solutions-Architect_R-02864"
   }
 ]);
