@@ -673,12 +673,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Elevate Digital",
     "role": "Pre-Sales Solution Architect - Remote - Perm",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-26",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-29",
+    "stage": "Application-stage rejection",
     "source": "LinkedIn",
-    "notes": "Application submission confirmed Dec. 26 Eastern.",
+    "notes": "Application submission confirmed Dec. 26 Eastern. Non-selection received Dec. 29 Eastern for the same LinkedIn requisition.",
     "jobUrl": "https://www.linkedin.com/jobs/view/4502966077/"
   },
   {
@@ -812,5 +812,16 @@ window.APPLICATIONS.push(...[
     "source": "Applicant and employer confirmation",
     "notes": "Applicant confirmed submission Dec. 30, 2026 Eastern; employer acknowledgment received that day. Requisition R-02864, distinct from the October director applications.",
     "jobUrl": "https://opensity.wd503.myworkdayjobs.com/en-US/Opensity/job/USA-Remote/IT-Solutions-Architect_R-02864"
+  },
+  {
+    "company": "Beacon Credit Union",
+    "role": "Systems Administrator",
+    "status": "Applied",
+    "appliedDate": "2026-12-29",
+    "rejectedDate": "",
+    "stage": "Additional information completed; under review",
+    "source": "Employer confirmation",
+    "notes": "Employer confirmed original submission Dec. 29 Eastern. Requested additional information and confirmed completion Dec. 30; same application, not a second submission.",
+    "jobUrl": ""
   }
 ]);
