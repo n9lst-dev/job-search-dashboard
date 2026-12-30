@@ -403,7 +403,7 @@ window.APPLICATIONS.push(...[
     "rejectedDate": "",
     "stage": "Application submitted",
     "source": "Employer confirmation; HiringCafe export",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting.",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting. Additional receipt for the same title on Dec. 30; export still lists the Dec. 16 posting. Separate application identity not established.",
     "jobUrl": "https://hiringcafe.com/job/sp8r04pmp252ymek"
   },
   {
@@ -721,9 +721,9 @@ window.APPLICATIONS.push(...[
     "appliedDate": "2026-12-30",
     "rejectedDate": "",
     "stage": "Application submitted",
-    "source": "Employer confirmation",
+    "source": "Employer confirmation; HiringCafe tracker",
     "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern.",
-    "jobUrl": ""
+    "jobUrl": "https://hiringcafe.com/job/xvzworr71hwbfaou"
   },
   {
     "company": "Teleport",
@@ -735,5 +735,49 @@ window.APPLICATIONS.push(...[
     "source": "Employer confirmation",
     "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern.",
     "jobUrl": ""
+  },
+  {
+    "company": "Hopper",
+    "role": "Senior Technical Account Manager - Travel Supply",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Employer confirmed receipt Dec. 30 Eastern; applicant export identifies the role.",
+    "jobUrl": "https://hiringcafe.com/job/yy671tsqu5j1gcai"
+  },
+  {
+    "company": "ClickUp",
+    "role": "Senior Technical Account Manager (AMER)",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Fresh Dec. 30 receipt and Applied export entry support a new dated attempt. Earlier Nov. 26 application retained; exact requisition relationship not established.",
+    "jobUrl": "https://hiringcafe.com/job/h86tjith2llet9xo"
+  },
+  {
+    "company": "Docker",
+    "role": "Sr Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Fresh Dec. 30 receipt and Applied export entry support a new dated attempt. Earlier Sep. 24 application retained; exact requisition relationship not established.",
+    "jobUrl": "https://hiringcafe.com/job/1n44m29sr14grpax"
+  },
+  {
+    "company": "Sift",
+    "role": "Technical Account Manager",
+    "status": "Applied",
+    "appliedDate": "2026-12-30",
+    "rejectedDate": "",
+    "stage": "Application submitted",
+    "source": "Employer confirmation; HiringCafe tracker",
+    "notes": "Fresh Dec. 30 receipt and Applied export entry support a new dated attempt. Earlier Nov. 19 rejection retained; exact requisition relationship not established.",
+    "jobUrl": "https://hiringcafe.com/job/4n5ts3q8f5p5ei4z"
   }
 ]);
