@@ -205,7 +205,7 @@ window.APPLICATIONS.push(...[
     "rejectedDate": "",
     "stage": "Contingent offer accepted Dec. 18, 2026",
     "source": "Direct email; applicant confirmation; written offer",
-    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Pre-hire paperwork acknowledged complete Dec. 21. Client onboarding underway Dec. 24; final clearance and start date pending.",
+    "notes": "Resume submitted Dec. 1 for a confirmed Frontier assignment through Infinite Computer Solutions. Revised Solutions Architect offer accepted Dec. 18. Pre-hire paperwork acknowledged complete Dec. 21. Client onboarding underway Dec. 24; client equipment and account provisioning progressed Dec. 31. Final clearance and start date pending.",
     "jobUrl": ""
   },
   {
@@ -555,9 +555,9 @@ window.APPLICATIONS.push(...[
     "status": "Interview",
     "appliedDate": "2026-12-18",
     "rejectedDate": "",
-    "stage": "Recruiter interview scheduled Dec. 31, 2026",
+    "stage": "Recruiter interview completed Dec. 31, 2026",
     "source": "Employer and applicant confirmation",
-    "notes": "Employer confirmed application receipt Dec. 18 and recruiter interview scheduling Dec. 28.",
+    "notes": "Employer confirmed application receipt Dec. 18 and recruiter interview scheduling Dec. 28. Recruiter interview completed Dec. 31; next steps pending.",
     "jobUrl": "https://jobs.lever.co/quantum-health/37b640a3-6553-467c-a21d-03aa4d915063"
   },
   {
@@ -618,12 +618,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Novee Security",
     "role": "Technical Account Manager",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-26",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2026-12-31",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation; HiringCafe tracker",
-    "notes": "Employer confirmed receipt on Dec. 26, 2026 Eastern.",
+    "notes": "Employer confirmed receipt Dec. 26 and non-selection Dec. 31, 2026 Eastern.",
     "jobUrl": "https://hiringcafe.com/job/g5j1pdmeozj54pgr"
   },
   {
