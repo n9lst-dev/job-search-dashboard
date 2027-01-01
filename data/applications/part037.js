@@ -401,9 +401,9 @@ window.APPLICATIONS.push(...[
     "status": "Applied",
     "appliedDate": "2026-12-16",
     "rejectedDate": "",
-    "stage": "Application submitted",
+    "stage": "Application submitted; same-title rejection attribution unresolved",
     "source": "Employer confirmation; HiringCafe export",
-    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists the matching posting. A new submission was confirmed by the applicant on Dec. 30; it may be to the same requisition.",
+    "notes": "Employer confirmed application receipt Dec. 16, 2026. HiringCafe lists matching posting. New submission Dec. 30 confirmed. Employer declined candidacy for same title Jan. 1, 2027; notice did not distinguish attempts. Do not count a second rejection or change original date.",
     "jobUrl": "https://hiringcafe.com/job/sp8r04pmp252ymek"
   },
   {
@@ -706,12 +706,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Illumio",
     "role": "Technical Account Manager II",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-30",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2027-01-01",
+    "stage": "Application-stage rejection",
     "source": "Employer confirmation",
-    "notes": "Employer confirmed receipt on Dec. 30, 2026 Eastern. Separate title from the November Sr. Technical Account Manager application; historical rejection preserved.",
+    "notes": "Employer confirmed receipt Dec. 30, 2026 and non-selection Jan. 1, 2027 Eastern. Separate title from the November Sr. Technical Account Manager application; historical rejection preserved.",
     "jobUrl": ""
   },
   {
@@ -783,12 +783,12 @@ window.APPLICATIONS.push(...[
   {
     "company": "Rippling",
     "role": "Manager, Technical Account Management, Key Accounts",
-    "status": "Applied",
+    "status": "Rejected",
     "appliedDate": "2026-12-30",
-    "rejectedDate": "",
-    "stage": "Application submitted",
+    "rejectedDate": "2027-01-01",
+    "stage": "Role rejection received; exact submission attribution unconfirmed",
     "source": "Employer and applicant confirmation",
-    "notes": "Applicant confirmed a new submission Dec. 30; employer acknowledgment received that day. May be a repeat application to the Dec. 16 requisition; original application preserved.",
+    "notes": "Applicant confirmed new submission Dec. 30, 2026; employer acknowledgment received that day. Employer declined candidacy for this exact role Jan. 1, 2027. Rejection recorded once against most recent submission; it did not distinguish Dec. 16 and Dec. 30 attempts. Requisition identity remains unresolved.",
     "jobUrl": ""
   },
   {
